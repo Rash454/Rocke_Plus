@@ -1,0 +1,14 @@
+{
+  "name": "rocke-plus-dental",
+  "version": "1.0.0",
+  "description": "Rocke Plus — Premium dental porcelain and zirconia materials website",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwind -i ./input.css -o ./output.css --minify",
+    "watch:css": "tailwind -i ./input.css -o ./output.css --watch",
+    "dev": "npm run watch:css"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

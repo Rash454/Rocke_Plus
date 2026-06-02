@@ -1,0 +1,86 @@
+/**
+ * Rocke Plus — Design System
+ * Single source of truth for colors, spacing, radius, shadows, and motion.
+ * Consumed by tailwind.config.js and src/input.css
+ */
+
+:root {
+  /* ── Brand Colors (RGB channels for Tailwind alpha support) ── */
+  --color-primary: 14 165 233;
+  --color-primary-dark: 2 132 199;
+  --color-primary-darker: 3 105 161;
+  --color-primary-light: 224 242 254;
+  --color-primary-muted: 186 230 253;
+
+  --color-secondary: 56 189 248;
+  --color-secondary-dark: 14 165 233;
+
+  --color-accent: 125 211 252;
+  --color-accent-soft: 240 249 255;
+
+  /* ── Surfaces & Backgrounds ── */
+  --color-background: 255 255 255;
+  --color-background-alt: 240 249 255;
+  --color-background-muted: 248 252 255;
+  --color-surface: 255 255 255;
+  --color-surface-elevated: 255 255 255;
+
+  /* ── Text ── */
+  --color-text: 15 23 42;
+  --color-text-secondary: 51 65 85;
+  --color-text-muted: 100 116 139;
+  --color-text-inverse: 255 255 255;
+
+  /* ── Borders ── */
+  --color-border: 14 165 233;
+  --color-border-subtle: 226 232 240;
+  --color-border-glass: 255 255 255;
+
+  /* ── Glass / Overlay ── */
+  --color-glass: 255 255 255;
+  --color-overlay-start: 224 242 254;
+  --color-overlay-mid: 186 230 253;
+  --color-overlay-end: 14 165 233;
+
+  /* ── Border Radius ── */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-soft: 0 4px 24px -4px rgb(14 165 233 / 0.12);
+  --shadow-card: 0 8px 32px -8px rgb(15 23 42 / 0.08);
+  --shadow-card-hover: 0 20px 48px -12px rgb(14 165 233 / 0.2);
+  --shadow-button: 0 4px 14px -2px rgb(14 165 233 / 0.45);
+  --shadow-button-hover: 0 8px 24px -4px rgb(14 165 233 / 0.55);
+  --shadow-logo: 0 4px 14px -2px rgb(14 165 233 / 0.25);
+  --shadow-nav-inset: 0 1px 0 rgb(255 255 255 / 0.8) inset;
+
+  /* ── Spacing (layout rhythm) ── */
+  --space-section-y: 5rem;
+  --space-section-y-lg: 7rem;
+  --space-container-x: 1rem;
+  --space-nav-height: 4rem;
+  --space-nav-height-lg: 5rem;
+
+  /* ── Typography ── */
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+
+  /* ── Motion ── */
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 200ms;
+  --duration-normal: 350ms;
+  --duration-slow: 600ms;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --space-section-y: 7rem;
+    --space-container-x: 2rem;
+  }
+}

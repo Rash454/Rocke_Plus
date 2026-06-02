@@ -1,0 +1,260 @@
+:root {
+  --color-primary: 14 165 233;
+  --color-primary-dark: 2 132 199;
+  --color-primary-darker: 3 105 161;
+  --color-primary-light: 224 242 254;
+  --color-primary-muted: 186 230 253;
+
+  --color-secondary: 56 189 248;
+  --color-secondary-dark: 14 165 233;
+
+  --color-accent: 125 211 252;
+  --color-accent-soft: 240 249 255;
+
+  --color-background: 255 255 255;
+  --color-background-alt: 240 249 255;
+  --color-background-muted: 248 252 255;
+  --color-surface: 255 255 255;
+  --color-surface-elevated: 255 255 255;
+
+  --color-text: 15 23 42;
+  --color-text-secondary: 51 65 85;
+  --color-text-muted: 100 116 139;
+  --color-text-inverse: 255 255 255;
+
+  --color-border: 14 165 233;
+  --color-border-subtle: 226 232 240;
+  --color-border-glass: 255 255 255;
+
+  --color-glass: 255 255 255;
+  --color-overlay-start: 224 242 254;
+  --color-overlay-mid: 186 230 253;
+  --color-overlay-end: 14 165 233;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 4px 24px -4px rgb(14 165 233 / 0.12);
+  --shadow-card: 0 8px 32px -8px rgb(15 23 42 / 0.08);
+  --shadow-card-hover: 0 20px 48px -12px rgb(14 165 233 / 0.2);
+  --shadow-button: 0 4px 14px -2px rgb(14 165 233 / 0.45);
+  --shadow-button-hover: 0 8px 24px -4px rgb(14 165 233 / 0.55);
+  --shadow-logo: 0 4px 14px -2px rgb(14 165 233 / 0.25);
+  --shadow-nav-inset: 0 1px 0 rgb(255 255 255 / 0.8) inset;
+
+  --space-section-y: 5rem;
+  --space-section-y-lg: 7rem;
+  --space-container-x: 1rem;
+  --space-nav-height: 4rem;
+  --space-nav-height-lg: 5rem;
+
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 200ms;
+  --duration-normal: 350ms;
+  --duration-slow: 600ms;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --space-section-y: 7rem;
+    --space-container-x: 2rem;
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-text antialiased font-sans;
+  }
+}
+
+@layer components {
+  .nav-glass {
+    background: rgb(var(--color-glass) / 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgb(var(--color-border) / 0.08);
+    box-shadow: var(--shadow-nav-inset);
+  }
+
+  .nav-link {
+    @apply relative text-sm font-medium tracking-wide text-text-muted transition-colors duration-normal ease-smooth;
+  }
+
+  .nav-link::after {
+    content: "";
+    @apply absolute left-1/2 -bottom-1 h-0.5 w-0 rounded-full bg-gradient-divider;
+    transform: translateX(-50%);
+    transition: width var(--duration-normal) var(--ease-smooth);
+  }
+
+  .nav-link:hover {
+    @apply text-primary-dark;
+  }
+
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+
+  .btn-medical {
+    @apply inline-flex items-center justify-center gap-2 rounded-ds-full px-6 py-2.5 text-sm font-semibold tracking-wide text-text-inverse bg-gradient-primary shadow-button transition-all duration-normal ease-smooth;
+  }
+
+  .btn-medical:hover {
+    @apply -translate-y-0.5 shadow-button-hover;
+  }
+
+  .btn-medical:active {
+    @apply translate-y-0;
+  }
+
+  .btn-medical-outline {
+    @apply border-2 border-primary/35 bg-transparent text-primary-dark shadow-none;
+  }
+
+  .btn-medical-outline:hover {
+    @apply border-primary bg-primary-light shadow-soft;
+  }
+
+  .hero-overlay {
+    @apply bg-gradient-hero;
+  }
+
+  .section-label {
+    @apply inline-block text-xs font-semibold tracking-[0.2em] text-primary;
+  }
+
+  .section-title {
+    @apply font-display text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-tight text-text;
+  }
+
+  .divider-gradient {
+    @apply h-[3px] w-16 rounded-ds-full bg-gradient-divider;
+  }
+
+  .product-card {
+    @apply overflow-hidden rounded-ds-xl border border-primary/10 bg-surface shadow-card transition-all duration-normal ease-smooth;
+  }
+
+  .product-card:hover {
+    @apply -translate-y-2 border-primary/20 shadow-card-hover;
+  }
+
+  .product-card-image {
+    @apply aspect-[4/3] overflow-hidden;
+  }
+
+  .product-card-image img {
+    @apply transition-transform duration-slow ease-smooth;
+  }
+
+  .product-card:hover .product-card-image img {
+    @apply scale-[1.06];
+  }
+
+  .image-frame {
+    @apply relative overflow-hidden rounded-ds-xl shadow-card;
+  }
+
+  .image-frame::before {
+    content: "";
+    @apply pointer-events-none absolute inset-0 z-[1] rounded-[inherit] border border-border-glass/60;
+  }
+
+  .image-accent {
+    @apply absolute -left-6 -top-6 z-[-1] h-[40%] w-[40%] rounded-ds-xl bg-gradient-accent-block;
+  }
+
+  .spec-table {
+    @apply w-full border-separate border-spacing-0 overflow-hidden rounded-ds-xl border border-primary/15 shadow-card;
+  }
+
+  .spec-table thead {
+    @apply bg-gradient-spec-header;
+  }
+
+  .spec-table th {
+    @apply px-6 py-4 text-left text-[0.8125rem] font-semibold uppercase tracking-wider text-primary-dark;
+  }
+
+  .spec-table td {
+    @apply border-t border-primary/10 bg-surface px-6 py-4 text-[0.9375rem] text-text transition-colors duration-normal;
+  }
+
+  .spec-table tbody tr:hover td {
+    @apply bg-background-muted;
+  }
+
+  .spec-table td:first-child {
+    @apply w-[35%] bg-background-muted font-semibold text-text-muted;
+  }
+
+  .footer-surface {
+    @apply border-t border-primary/15 bg-gradient-footer;
+  }
+
+  .mobile-menu-toggle {
+    @apply sr-only;
+  }
+
+  .mobile-menu-btn {
+    @apply hidden cursor-pointer flex-col gap-[5px] p-2;
+  }
+
+  .mobile-menu-btn span {
+    @apply block h-0.5 w-6 rounded-full bg-primary-dark transition-all duration-normal;
+  }
+
+  @media (max-width: 1023px) {
+    .mobile-menu-btn {
+      @apply flex;
+    }
+
+    .nav-mobile-panel {
+      @apply fixed right-[-100%] top-0 z-40 flex h-screen w-[min(320px,85vw)] flex-col items-start gap-6 bg-glass/95 px-8 pb-8 pt-20 shadow-card backdrop-blur-xl;
+      transition: right var(--duration-normal) var(--ease-smooth);
+    }
+
+    .mobile-menu-toggle:checked ~ .nav-mobile-panel {
+      @apply right-0;
+    }
+
+    .mobile-menu-toggle:checked ~ .mobile-menu-btn span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .mobile-menu-toggle:checked ~ .mobile-menu-btn span:nth-child(2) {
+      @apply opacity-0;
+    }
+
+    .mobile-menu-toggle:checked ~ .mobile-menu-btn span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+    }
+  }
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply outline-2 outline-offset-[3px] outline-primary;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  @apply focus-ring;
+}

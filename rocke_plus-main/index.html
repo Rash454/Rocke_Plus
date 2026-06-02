@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rocke Plus — Premium dental porcelain and zirconia materials for laboratories and clinicians. Precision, aesthetics, and durability for 25 years." />
+  <title>Rocke Plus | Dental Porcelain & Zircon Materials</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Compiled Tailwind CSS (run: npm run build:css) -->
+  <link rel="stylesheet" href="output.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER — Sticky Glass Navigation
+       ============================================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 nav-glass">
+    <div class="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-nav lg:h-nav-lg" aria-label="Main navigation">
+
+        <!-- Left: Logo & Tagline -->
+        <a href="index.html" class="flex items-center gap-3 sm:gap-4 shrink-0 group">
+          <div class="hidden sm:block">
+            <span class="block font-display text-xl font-semibold text-text leading-tight">Rocke Plus</span>
+            <span class="block text-[0.65rem] sm:text-xs text-primary-dark font-medium tracking-wide">Focused on Dentistry for 25 Years</span>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle (CSS-only) -->
+        <input type="checkbox" id="mobile-menu" class="mobile-menu-toggle" aria-hidden="true" />
+        <label for="mobile-menu" class="mobile-menu-btn lg:hidden z-50" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- Center: Navigation Links (Desktop) -->
+        <ul class="hidden lg:flex items-center gap-10">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="" class=" nav-link font-bold text-sm"></a> Made In Japan </li></p>
+        </ul>
+
+        <!-- Right: Contact Button -->
+        <div class="hidden lg:block">
+          <a href="mailto:rocke200026@gmail.com" class="btn-medical">Contact Us</a>
+        </div>
+
+        <!-- Mobile Navigation Panel -->
+        <ul class="nav-mobile-panel lg:hidden">
+          <li><a href="#home" class="nav-link text-lg">Home</a></li>
+          <li><a href="#about" class="nav-link text-lg">About</a></li>
+          <li><a href="#products" class="nav-link text-lg">Products</a></li>
+          <li><a href="" class=" nav-link font-bold text-sm"></a> Made In Japan </li></p>
+
+          <li class="pt-4 w-full">
+            <a href="mailto:rocke200026@gmail.com" class="btn-medical w-full">Contact Us</a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="home" class="relative min-h-screen flex items-center pt-nav lg:pt-nav-lg">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="./src/products/Porc2.jfif"
+          alt="Dental laboratory with porcelain and ceramic materials"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="relative z-10 max-w-container mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+        <div class="max-w-3xl animate-fade-up">
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold text-text leading-[1.1] mb-6">
+            Porcelain &amp; Zirconia<br />
+            <span class="text-primary-dark">Crafted for Excellence</span>
+          </h1>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#products" class="btn-medical text-base px-8 py-3.5">Explore Products</a>
+            <a href="#about" class="btn-medical text-white px-8 py-3.5">Our Story</a>
+          </div>
+        </div>
+
+        <div class="relative z-10 mt-16 lg:mt-24 grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 max-w-4xl">
+          <div class="bg-surface/80 backdrop-blur-sm rounded-ds-2xl p-5 sm:p-6 border border-border-glass/60 shadow-card text-center transition-transform duration-normal hover:-translate-y-1">
+            <span class="font-display text-3xl sm:text-4xl font-semibold text-primary-dark">25+</span>
+            <p class="text-sm text-text-muted mt-1">Years in Dentistry</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section id="about" class="py-section lg:py-section-lg bg-background">
+      <div class="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+          <div class="relative order-2 lg:order-1">
+            <div class="image-accent" aria-hidden="true"></div>
+            <div class="image-frame">
+              <img
+                src="./src/products/Zericon.jpeg"
+                alt="Dental technician working with porcelain materials"
+                class="w-full h-auto object-cover aspect-[4/5] lg:aspect-[5/6]"
+              />
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <span class="section-label">ABOUT ROCKE+</span>
+            <h2 class="section-title mt-3 mb-4">Materials for the Modern Dental Laboratory</h2>
+            <div class="divider-gradient mb-8"></div>
+
+            <p class="text-text-muted leading-relaxed mb-6">
+   Committed to building a future oriented dental digital ecosystem
+            </p>
+            <p class="text-text-muted leading-relaxed mb-8">
+Advanced Materials Technology Co., Ltd is located on Weisi Road in Yichuan Industrial
+Agglomeration Zone. It was founded in 1999in Luoyang High tech Zone  The company currently
+specializes in dental porcelain powder            </p>
+
+            <ul class="space-y-5">
+              <li class="flex gap-4 items-start group">
+                <div class="shrink-0 w-10 h-10 rounded-ds-xl bg-background-alt flex items-center justify-center text-primary-dark transition-colors duration-normal group-hover:bg-primary-light">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-text mb-1">Precision</h3>
+                  <p class="text-sm text-text-muted">Advanced manufacturing processes ensure controlled and consistent material composition for accurate dental applications and reliable performance.</p>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start group">
+                <div class="shrink-0 w-10 h-10 rounded-ds-xl bg-background-alt flex items-center justify-center text-primary-dark transition-colors duration-normal group-hover:bg-primary-light">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" /></svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-text mb-1">Aesthetics</h3>
+                  <p class="text-sm text-text-muted">Developed dental porcelain materials designed to replicate natural tooth appearance with realistic color depth and lifelike optical properties</p>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start group">
+                <div class="shrink-0 w-10 h-10 rounded-ds-xl bg-background-alt flex items-center justify-center text-primary-dark transition-colors duration-normal group-hover:bg-primary-light">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-text mb-1">Durability &amp; Innovation</h3>
+                  <p class="text-sm text-text-muted">High-performance dental porcelain powder engineered with modern production technology to ensure long-lasting strength and continuous material improvement.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PRODUCTS SECTION
+         ============================================ -->
+    <section id="products" class="py-section lg:py-section-lg bg-background-alt/50">
+      <div class="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-2xl mx-auto mb-14 lg:mb-16">
+          <span class="text-primary font-bold">Our Products</span>
+          <h2 class="section-title mt-3 mb-4">Dental Material</h2>
+          <div class="divider-gradient mx-auto mb-6"></div>
+          <p class="text-text-muted leading-relaxed">
+            Explore our comprehensive range of porcelain powders, zirconia discs — each formulated for consistent, repeatable results.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+          <div class="product-card">
+            <div class="product-card-image">
+              <img src="./src/products/prod_1.png" alt="Lithium disilicate dental porcelain" class="w-full h-full object-cover object-center aspect-square" />
+            </div>
+            <div class="p-6 lg:p-7">
+              <h3 class="font-display text-2xl font-bold text-text mt-2 mb-3">Porcelain</h3>
+              <p class="text-sm text-text-muted mb-6 line-clamp-2">Excellent anti-cracking property of porcelain and natural tooth color reproduction</p>
+              <a href="product-details.html" class="btn-medical w-full text-center">View Details</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card-image">
+              <img src="./src/products/prod_2.png" alt="Zirconia dental disc material" class="w-full h-full object-cover object-center aspect-[4/3] " />
+            </div>
+            <div class="p-6 lg:p-7">
+              <h3 class="font-display text-2xl font-bold text-text mt-2 mb-3">Zirconia</h3>
+              <p class="text-sm text-text-muted mb-6 line-clamp-2">Zirconia is a strong dental ceramic used for crowns and bridges. It offers high durability, excellent fracture resistance, and a natural tooth-like appearance for long-lasting restorations.</p>
+              <a href="./product_details_2.html" class="btn-medical w-full text-center">View Details</a>
+            </div>
+          </div>
+
+         
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT CTA
+         ============================================ -->
+
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer-surface py-12 lg:py-14">
+    <div class="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-6">
+
+        <a href="index.html" class="flex items-center gap-3 group text-center lg:text-left">
+          <div>
+            <span class="block font-display text-lg font-semibold text-text">Rocke Plus</span>
+            <span class="block text-xs text-primary-dark font-medium">Focused on Dentistry for 25 Years</span>
+          </div>
+        </a>
+
+        <nav aria-label="Footer navigation">
+          <ul class="flex flex-wrap justify-center gap-6 sm:gap-10">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#products" class="nav-link">Products</a></li>
+          </ul>
+        </nav>
+
+        <a href="mailto:rocke200026@gmail.com" class="btn-medical shrink-0">Contact Us</a>
+      </div>
+
+      <div class="mt-10 pt-8 border-t border-primary/20 text-center">
+        <p class="text-sm text-text-muted">&copy; 2026 Rocke Plus Dental Materials. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
